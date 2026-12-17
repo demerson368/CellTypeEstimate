@@ -1,0 +1,37 @@
+cellName_A	cellName_B	intersection_genes
+Astro-Epen	GABA	Cyp26b1,Meis2,Nr2f1,Pax3,Prdm16,Sox9,Zfhx4,Zic4
+Astro-Epen	Glut	Lhx2,Lmx1a,Meis2,Nkx2-4,Nr2f1,Prdm16,Rfx4,Sox9,Zfhx4,Zic4
+Astro-Epen	Immune	
+Astro-Epen	MB Dopa	
+Astro-Epen	MB-HB Sero	
+Astro-Epen	OEC	
+Astro-Epen	OPC-Oligo	
+Astro-Epen	Vascular	
+GABA	Glut	Ano1,B130024G19Rik,Barhl2,Bcl11a,Bcl11b,Bcl6,Bhlhe22,Bmp6,Bnc2,Calb2,Cdc14a,Cdh23,Cntnap5a,Cplx3,Creb5,Ctxn3,Cxcl14,Dach2,Dlk1,Dmbx1,Ebf1,Ebf2,Ebf3,Egr3,Emx2,En1,Esr1,Esrrb,Etv1,Fibcd1,Foxa2,Foxg1,Foxo1,Foxp2,Gabrg3,Gad2,Galnt18,Gap43,Gbx2,Gli3,Glra1,Grid2,Grm5,Hmx2,Hopx,Hoxb3,Hoxb5,Hoxb6,Hoxb8,Hoxd3,Id4,Ikzf1,Irx2,Irx3,Isl1,L3mbtl4,Lamp5,Lef1,Lhx1,Lingo2,Lrrtm4,Maf,Mafa,Mafb,Mecom,Meis1,Meis2,Mkx,Myo5b,Myt1l,Ndnf,Neurod2,Neurod6,Nfia,Nfib,Nfix,Nhlh2,Nkx2-1,Npas1,Nr2f1,Nr2f2,Nr4a2,Nxph1,Onecut1,Onecut2,Onecut3,Otp,Otx2,Otx2os1,Pax5,Pax6,Pax7,Pax8,Peg3,Pou3f3,Pou6f2,Pparg,Prdm16,Prox1,Rorb,Rprml,Rreb1,Rxfp1,Sall3,Satb2,Scn5a,Sema3a,Shox2,Six3,Six6,Slc30a3,Smad3,Sorcs3,Sox1ot,Sox2,Sox6,Sox8,Sox9,Sp8,Sp9,Spp1,Sv2b,Syt6,Tbx3,Tcf7l2,Tenm2,Tfap2b,Tmem163,Tox,Tox2,Tox3,Tshz2,Vip,Zbtb7c,Zeb2,Zfhx3,Zfhx4,Zfp521,Zfp536,Zfpm2,Zic1,Zic4,Zic5,Zim1
+GABA	Immune	Etv1,Ikzf1,Maf,Sall1
+GABA	MB Dopa	En1,Slc6a3
+GABA	MB-HB Sero	Gata3
+GABA	OEC	Bnc2
+GABA	OPC-Oligo	St18
+GABA	Vascular	Bnc2,Mafb,Sox6
+Glut	Immune	Etv1,Ikzf1,Maf,Runx1
+Glut	MB Dopa	En1
+Glut	MB-HB Sero	Lmx1b
+Glut	OEC	Bnc2,Foxd3
+Glut	OPC-Oligo	
+Glut	Vascular	Bnc2,Mafb,Sox6
+Immune	MB Dopa	
+Immune	MB-HB Sero	
+Immune	OEC	
+Immune	OPC-Oligo	
+Immune	Vascular	
+MB Dopa	MB-HB Sero	
+MB Dopa	OEC	
+MB Dopa	OPC-Oligo	
+MB Dopa	Vascular	
+MB-HB Sero	OEC	
+MB-HB Sero	OPC-Oligo	
+MB-HB Sero	Vascular	
+OEC	OPC-Oligo	Sox10
+OEC	Vascular	Bnc2
+OPC-Oligo	Vascular	

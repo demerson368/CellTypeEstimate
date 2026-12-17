@@ -1,0 +1,314 @@
+tissueType	cellName	geneSymbolmore1	geneSymbolmore2	shortName	subclass.markers.combo	subclass.tf.markers.combo	subClass
+Brain	Glut	Car3,Slc17a7,Cux2		Glut	Car3,Slc17a7	Cux2	Glut
+Brain	Glut	Npsr1,Plekha2,Foxo6,Lin28b,Hes1		Glut	Npsr1,Plekha2	Foxo6,Lin28b,Hes1	Glut
+Brain	Glut	Susd5,Slc17a7,Mas1,Fezf2,Foxo6		Glut	Susd5,Slc17a7,Mas1	Fezf2,Foxo6	Glut
+Brain	Glut	Herc6,Slc17a7,Blnk,Sulf1,Gucy1a1,Pde7b		Glut	Herc6,Slc17a7,Blnk,Sulf1,Gucy1a1,Pde7b		Glut
+Brain	Glut	Trbc2,Slc17a7,Prrg1,Arhgap25,Fezf2		Glut	Trbc2,Slc17a7,Prrg1,Arhgap25	Fezf2	Glut
+Brain	Glut	Col26a1,Herc6,Cux2		Glut	Col26a1,Herc6	Cux2	Glut
+Brain	Glut	Stard8,Slc17a7,Ccbe1,Otof,Glis3		Glut	Stard8,Slc17a7,Ccbe1,Otof	Glis3	Glut
+Brain	Glut	Cd44,Slc17a7,Cemip,Cux2,Klf3		Glut	Cd44,Slc17a7,Cemip	Cux2,Klf3	Glut
+Brain	Glut	Igfn1,Dach1,Tbr1,Npas3		Glut	Igfn1,Dach1	Tbr1,Npas3	Glut
+Brain	Glut	Abi3bp,C1ql3,Prss23,Tbr1,Lin28b		Glut	Abi3bp,C1ql3,Prss23	Tbr1,Lin28b	Glut
+Brain	Glut	Itpka		Glut	Itpka		Glut
+Brain	Glut	Slc17a7,Crym		Glut	Slc17a7,Crym		Glut
+Brain	Glut	Trh,Slc17a7,Lin28b		Glut	Trh,Slc17a7	Lin28b	Glut
+Brain	Glut	Ccn3,C1ql3,Man1a,Fezf2		Glut	Ccn3,C1ql3,Man1a	Fezf2	Glut
+Brain	Glut	Abca8a,Dcn,Fosl2,Lhx9		Glut	Abca8a,Dcn	Fosl2,Lhx9	Glut
+Brain	Glut	Spink8,Fezf2		Glut	Spink8	Fezf2	Glut
+Brain	Glut	Tspan18,Slc17a7,Hes1,Lhx9,Hes1		Glut	Tspan18,Slc17a7,Hes1	Lhx9,Hes1	Glut
+Brain	Glut	Tll1,Glis3		Glut	Tll1	Glis3	Glut
+Brain	Glut	Cux2,Tead1		Glut		Cux2,Tead1	Glut
+Brain	Glut	Grik3,Brinp3,Ovol2,Tbr1		Glut	Grik3,Brinp3	Ovol2,Tbr1	Glut
+Brain	Glut	Il22,Cbln1,Irf8		Glut	Il22,Cbln1	Irf8	Glut
+Brain	Glut	Lratd2,Slc17a7,Fezf2,Fezf2		Glut	Lratd2,Slc17a7,Fezf2	Fezf2	Glut
+Brain	Glut	Rab38,Pou3f1,Hcn1,Fezf2		Glut	Rab38,Pou3f1,Hcn1	Fezf2	Glut
+Brain	Glut	Lipm,Fezf2		Glut	Lipm	Fezf2	Glut
+Brain	Glut	Map3k15,Slc17a7,Ovol2,Fezf2		Glut	Map3k15,Slc17a7	Ovol2,Fezf2	Glut
+Brain	Glut	Sim1,Slc17a7,Sim1,Tbr1		Glut	Sim1,Slc17a7	Sim1,Tbr1	Glut
+Brain	Glut	Calca,Fezf2,Hes1		Glut	Calca	Fezf2,Hes1	Glut
+Brain	Glut	Nxph3,Npr3		Glut	Nxph3,Npr3		Glut
+Brain	Glut	Clic5		Glut	Clic5		Glut
+Brain	Glut	Tbr1,Rprm		Glut	Tbr1,Rprm		Glut
+Brain	Glut	Sntb1,Prss35,Ankrd33b,Tbr1,Grhl1		Glut	Sntb1,Prss35,Ankrd33b	Tbr1,Grhl1	Glut
+Brain	Glut	Fezf2,Fezf2,Ascl1		Glut	Fezf2	Fezf2,Ascl1	Glut
+Brain	Glut	Crybg1,Nxph3,Fezf2		Glut	Crybg1,Nxph3	Fezf2	Glut
+Brain	Glut	Aox3		Glut	Aox3		Glut
+Brain	Glut	Eomes,Cck,Eomes		Glut	Eomes,Cck	Eomes	Glut
+Brain	Glut	Trp73,Trp73		Glut	Trp73	Trp73	Glut
+Brain	Glut	Itpka,C1ql3,Glis3		Glut	Itpka,C1ql3	Glis3	Glut
+Brain	Glut	Mex3a,Neurod1,Tbr1,Sox4		Glut	Mex3a,Neurod1	Tbr1,Sox4	Glut
+Brain	GABA	Gm5087,Gabra3,Arx,Npas2		GABA	Gm5087,Gabra3	Arx,Npas2	GABA
+Brain	GABA	Vipr2,Frmd7,Tenm4,Dlx1		GABA	Vipr2,Frmd7,Tenm4	Dlx1	GABA
+Brain	GABA	Apold1,Kcnmb2,Zic2		GABA	Apold1,Kcnmb2	Zic2	GABA
+Brain	GABA	Frmd7,Tcap,Dlx1		GABA	Frmd7,Tcap	Dlx1	GABA
+Brain	GABA	Lpar1,Lgr5,Nfatc1,Dlx1		GABA	Lpar1,Lgr5	Nfatc1,Dlx1	GABA
+Brain	GABA	2610307P16Rik,Dlx1,Dlx2		GABA	2610307P16Rik,Dlx1	Dlx2	GABA
+Brain	GABA	Grpr		GABA	Grpr		GABA
+Brain	GABA	Egln3,Dlx1as		GABA	Egln3,Dlx1as		GABA
+Brain	GABA	Htr3a,Ntng1,Arx,Rara		GABA	Htr3a,Ntng1	Arx,Rara	GABA
+Brain	GABA	Dlx1,Tshz1		GABA		Dlx1,Tshz1	GABA
+Brain	GABA	Mctp2,Lhx6,Cryab,Arid5a,Lhx6,Nr2e1		GABA	Mctp2,Lhx6,Cryab	Arid5a,Lhx6,Nr2e1	GABA
+Brain	GABA	Pvalb,Vipr2,Lhx6,Scrt2,Ikzf2		GABA	Pvalb,Vipr2	Lhx6,Scrt2,Ikzf2	GABA
+Brain	GABA	Rbp4,Lhx6,Zfp804b,Lhx6,Klf5		GABA	Rbp4,Lhx6,Zfp804b	Lhx6,Klf5	GABA
+Brain	GABA	Rbp4,Lhx6,Reln		GABA	Rbp4,Lhx6,Reln		GABA
+Brain	GABA	Gna14,Lhx6		GABA	Gna14,Lhx6		GABA
+Brain	GABA	Lhx8,Lhx6		GABA	Lhx8	Lhx6	GABA
+Brain	GABA	Lhx6,Hhip,Lhx6,Rarb		GABA	Lhx6,Hhip	Lhx6,Rarb	GABA
+Brain	GABA	Gbx1,Lhx6,Gbx1,Lhx6		GABA	Gbx1,Lhx6	Gbx1,Lhx6	GABA
+Brain	GABA	Chat,Lhx8		GABA	Chat,Lhx8		GABA
+Brain	GABA	Lcp1,Arx		GABA	Lcp1	Arx	GABA
+Brain	GABA	Drd3,Prok2,Tshz1		GABA	Drd3,Prok2	Tshz1	GABA
+Brain	GABA	Prkch,Slc32a1,Drd1		GABA	Prkch,Slc32a1,Drd1		GABA
+Brain	GABA	Adora2a,Phactr1,Pcp4l1,Klf5		GABA	Adora2a,Phactr1,Pcp4l1	Klf5	GABA
+Brain	GABA	Rbp1,Gpr88,Alk,Tshz1,Pou3f4		GABA	Rbp1,Gpr88,Alk	Tshz1,Pou3f4	GABA
+Brain	GABA	Chst9		GABA	Chst9		GABA
+Brain	GABA	Col23a1,Adarb2,Arx		GABA	Col23a1,Adarb2	Arx	GABA
+Brain	GABA	Prdm12,Pcp4l1,Prdm12		GABA	Prdm12,Pcp4l1	Prdm12	GABA
+Brain	GABA	Prdm12,Eya4,Gria1,Prdm12		GABA	Prdm12,Eya4,Gria1	Prdm12	GABA
+Brain	GABA	Ptk2b,Slc32a1		GABA	Ptk2b,Slc32a1		GABA
+Brain	GABA	C130074G19Rik,Lbhd2,Slc32a1		GABA	C130074G19Rik,Lbhd2,Slc32a1		GABA
+Brain	GABA	Prdm12,Hs3st2,Shisa9,Runx1t1,Prdm12		GABA	Prdm12,Hs3st2,Shisa9,Runx1t1	Prdm12	GABA
+Brain	GABA	Slc18a2,Prdm12		GABA	Slc18a2	Prdm12	GABA
+Brain	GABA	Col6a3,Trpc4,Ptprm,Prdm12		GABA	Col6a3,Trpc4,Ptprm	Prdm12	GABA
+Brain	GABA	Slc32a1,Dlx1		GABA	Slc32a1	Dlx1	GABA
+Brain	GABA	Nxph2,Sox2ot,Fign,Lhx6,Zfp831		GABA	Nxph2,Sox2ot,Fign	Lhx6,Zfp831	GABA
+Brain	GABA	Nr2e1,Lhx6,Satb1,Nr2e1,Lhx6,Satb1		GABA	Nr2e1,Lhx6,Satb1	Nr2e1,Lhx6,Satb1	GABA
+Brain	GABA	Greb1,Lhx6,Lhx6		GABA	Greb1,Lhx6	Lhx6	GABA
+Brain	GABA	Avp,Esr2		GABA	Avp	Esr2	GABA
+Brain	GABA	Gad1,Dlx6		GABA	Gad1	Dlx6	GABA
+Brain	GABA	Zfp831		GABA		Zfp831	GABA
+Brain	GABA	Gpr88,Tshz1,Spock1,Tshz1		GABA	Gpr88,Tshz1,Spock1	Tshz1	GABA
+Brain	GABA	Zfp503,Wls,Elavl4		GABA	Zfp503,Wls,Elavl4		GABA
+Brain	GABA	Dlx6,6430628N08Rik,Fgf14,Dlx6,Zfp831,Aff2		GABA	Dlx6,6430628N08Rik,Fgf14	Dlx6,Zfp831,Aff2	GABA
+Brain	GABA	Rai14,Tac2,Gda,Arx		GABA	Rai14,Tac2,Gda	Arx	GABA
+Brain	GABA	Slc22a3		GABA	Slc22a3		GABA
+Brain	GABA	Lhx6,Lhx6		GABA	Lhx6	Lhx6	GABA
+Brain	GABA	Lhx8,Islr2,Pde11a,Lhx6		GABA	Lhx8,Islr2,Pde11a	Lhx6	GABA
+Brain	GABA	Gm29683,Lhx6,Pde11a,Lhx6		GABA	Gm29683,Lhx6,Pde11a	Lhx6	GABA
+Brain	GABA	Slc32a1,Arx,Dlx1		GABA	Slc32a1	Arx,Dlx1	GABA
+Brain	GABA	Rspo1,Slc32a1		GABA	Rspo1,Slc32a1		GABA
+Brain	GABA	Coch		GABA	Coch		GABA
+Brain	GABA	Hdc		GABA	Hdc		GABA
+Brain	GABA	Klf5		GABA		Klf5	GABA
+Brain	GABA	Prdm13,Gad1,Prdm13		GABA	Prdm13,Gad1	Prdm13	GABA
+Brain	GABA	Gsc,Gad1,Gsc		GABA	Gsc,Gad1	Gsc	GABA
+Brain	GABA	Arx,Sox2ot,Arx		GABA	Arx,Sox2ot	Arx	GABA
+Brain	GABA	Prdm12,Lrfn5,Dlx1,Prdm12,Dlx1		GABA	Prdm12,Lrfn5,Dlx1	Prdm12,Dlx1	GABA
+Brain	GABA	Gria3		GABA	Gria3		GABA
+Brain	GABA	Slc32a1,Gda,Arx		GABA	Slc32a1,Gda	Arx	GABA
+Brain	GABA	Arx		GABA		Arx	GABA
+Brain	GABA	Gsx1,Gsx1		GABA	Gsx1	Gsx1	GABA
+Brain	GABA	Lhx6,Lhx6		GABA	Lhx6	Lhx6	GABA
+Brain	GABA	Sox14,Dlx1,Sox14,Dlx1		GABA	Sox14,Dlx1	Sox14,Dlx1	GABA
+Brain	GABA	Slc32a1,Gal,Dlx1		GABA	Slc32a1,Gal	Dlx1	GABA
+Brain	GABA	Dlx1,Gal,Dlx1		GABA	Dlx1,Gal	Dlx1	GABA
+Brain	GABA	Usp29,Slc32a1,Dlx1		GABA	Usp29,Slc32a1	Dlx1	GABA
+Brain	GABA	Rmst		GABA	Rmst		GABA
+Brain	Glut	Cpa6,Gm31938,Zfp114,Dmrtb1,Sox5		Glut	Cpa6,Gm31938	Zfp114,Dmrtb1,Sox5	Glut
+Brain	Glut	Adgrd1,Sln,Eomes		Glut	Adgrd1,Sln	Eomes	Glut
+Brain	Glut	Cngb3,Tbr1		Glut	Cngb3	Tbr1	Glut
+Brain	Glut	Kcnh3,Adcyap1,Csmd3,Trhr,Id2		Glut	Kcnh3,Adcyap1,Csmd3,Trhr	Id2	Glut
+Brain	Glut	Kcnh3,Nxph4,Lhx9,Fam155a		Glut	Kcnh3,Nxph4,Lhx9,Fam155a		Glut
+Brain	Glut	Bmp7		Glut	Bmp7		Glut
+Brain	Glut	Gng8,Tbr1,Lhx9,Tub		Glut	Gng8,Tbr1	Lhx9,Tub	Glut
+Brain	Glut	Samd3,AW551984,Prlr,Tbr1,Lhx5		Glut	Samd3,AW551984,Prlr	Tbr1,Lhx5	Glut
+Brain	Glut	Trp73,Nrsn2,Trp73		Glut	Trp73,Nrsn2	Trp73	Glut
+Brain	Glut	Il31ra,Dmrta2,Galntl6,Dmrta2		Glut	Il31ra,Dmrta2,Galntl6	Dmrta2	Glut
+Brain	Glut	Megf10,Slc17a6,Stc1		Glut	Megf10,Slc17a6,Stc1		Glut
+Brain	Glut	Nrgn		Glut	Nrgn		Glut
+Brain	Glut	Tafa4,Asb4,Bsx		Glut	Tafa4,Asb4	Bsx	Glut
+Brain	Glut	Sfta3-ps,Slc17a6,Lhx5		Glut	Sfta3-ps,Slc17a6	Lhx5	Glut
+Brain	Glut	Slc17a6		Glut	Slc17a6		Glut
+Brain	Glut	Slc17a6,Bsx		Glut	Slc17a6,Bsx		Glut
+Brain	Glut	Vgll2,Lhx9		Glut	Vgll2	Lhx9	Glut
+Brain	Glut	Fezf1,Sfta3-ps,Htr7,Fezf1		Glut	Fezf1,Sfta3-ps,Htr7	Fezf1	Glut
+Brain	Glut	Nr5a1,Nr5a1		Glut	Nr5a1	Nr5a1	Glut
+Brain	Glut	Parpbp,Pmch,Otx1		Glut	Parpbp,Pmch	Otx1	Glut
+Brain	Glut	Sim2,Sgcz,Sim2,Sim1		Glut	Sim2,Sgcz	Sim2,Sim1	Glut
+Brain	Glut	Fezf1,Fezf1		Glut	Fezf1	Fezf1	Glut
+Brain	Glut	Pdyn,Tns1,Cadps2,Unc5d,Sim1,Creb3l2,Lhx5,Uncx		Glut	Pdyn,Tns1,Cadps2,Unc5d	Sim1,Creb3l2,Lhx5,Uncx	Glut
+Brain	Glut	Bsx,Slc17a6,Bsx,Sim1		Glut	Bsx,Slc17a6	Bsx,Sim1	Glut
+Brain	Glut	C1ql3		Glut	C1ql3		Glut
+Brain	Glut	Slc17a6,Sim1		Glut	Slc17a6	Sim1	Glut
+Brain	Glut	Dmrta2,Lncenc1,Dmrta2		Glut	Dmrta2,Lncenc1	Dmrta2	Glut
+Brain	Glut	Foxb1,Pitx2,Frmpd4,Foxb1,Pitx2,Thrb		Glut	Foxb1,Pitx2,Frmpd4	Foxb1,Pitx2,Thrb	Glut
+Brain	Glut	Foxb1,Foxb1		Glut	Foxb1	Foxb1	Glut
+Brain	Glut	Pitx2		Glut		Pitx2	Glut
+Brain	Glut	Gnrh1,Six1		Glut	Gnrh1	Six1	Glut
+Brain	Glut	Tacstd2,Foxb1,Gpc6,Foxb1,Sox5		Glut	Tacstd2,Foxb1,Gpc6	Foxb1,Sox5	Glut
+Brain	Glut	Foxb1,Foxb1		Glut	Foxb1	Foxb1	Glut
+Brain	Glut	Gng8,Pou4f1		Glut	Gng8	Pou4f1	Glut
+Brain	Glut	Pou4f1,Pou4f1		Glut	Pou4f1	Pou4f1	Glut
+Brain	Glut	C1ql2,Zbtb16		Glut	C1ql2	Zbtb16	Glut
+Brain	Glut	Npsr1,Trpm6,Sox5,Neurod1		Glut	Npsr1,Trpm6	Sox5,Neurod1	Glut
+Brain	Glut	Sema5b,Edaradd		Glut	Sema5b,Edaradd		Glut
+Brain	Glut	Slc9a3r1,Unc13c,Sox5		Glut	Slc9a3r1,Unc13c	Sox5	Glut
+Brain	Glut	Nox4,Rgs16,Esrrg		Glut	Nox4,Rgs16	Esrrg	Glut
+Brain	Glut	Otof,Lhfp,Esrrg		Glut	Otof,Lhfp	Esrrg	Glut
+Brain	Glut	Fzd5		Glut	Fzd5		Glut
+Brain	Glut	Slc17a6,Lin28b		Glut	Slc17a6	Lin28b	Glut
+Brain	Glut	Dmrta2,Cdh18,Dmrta2,Uncx		Glut	Dmrta2,Cdh18	Dmrta2,Uncx	Glut
+Brain	Glut	Ttc6,Pou4f1,Uncx		Glut	Ttc6	Pou4f1,Uncx	Glut
+Brain	Glut	Pitx2,Pitx2		Glut	Pitx2	Pitx2	Glut
+Brain	Glut	Dmrta2,Prkg1,Dmrta2		Glut	Dmrta2,Prkg1	Dmrta2	Glut
+Brain	Glut	Barhl1,Barhl1		Glut	Barhl1	Barhl1	Glut
+Brain	Glut	Pou4f3,Sgcz,Pou4f3		Glut	Pou4f3,Sgcz	Pou4f3	Glut
+Brain	Glut	Lhx9,Evx2,Evx2		Glut	Lhx9,Evx2	Evx2	Glut
+Brain	Glut	Tfap2d,C1ql2,Tfap2d		Glut	Tfap2d,C1ql2	Tfap2d	Glut
+Brain	Glut	C1ql4,Tfap2d		Glut	C1ql4	Tfap2d	Glut
+Brain	Glut	C1ql4,Calb1,Irx1		Glut	C1ql4,Calb1	Irx1	Glut
+Brain	Glut	C1ql4,Cacng3		Glut	C1ql4,Cacng3		Glut
+Brain	Glut	Tfap2d,Syt17,Tfap2d		Glut	Tfap2d,Syt17	Tfap2d	Glut
+Brain	Glut	Slc17a6,Klhl1,Dlgap2,Esrrg		Glut	Slc17a6,Klhl1,Dlgap2	Esrrg	Glut
+Brain	Glut	Barhl1,Lhx9,Barhl1,Lhx9		Glut	Barhl1,Lhx9	Barhl1,Lhx9	Glut
+Brain	Glut	Cck		Glut	Cck		Glut
+Brain	Glut	4930438E09Rik		Glut	4930438E09Rik		Glut
+Brain	Glut	Barhl1,D130079A08Rik,Kit,Barhl1,Pou4f1		Glut	Barhl1,D130079A08Rik,Kit	Barhl1,Pou4f1	Glut
+Brain	Glut	BC039966,Barhl1,Npsr1,Pou4f2,Barhl1,Pou4f2		Glut	BC039966,Barhl1,Npsr1,Pou4f2	Barhl1,Pou4f2	Glut
+Brain	Glut	Ntng2,Pou4f1,Pou4f1		Glut	Ntng2,Pou4f1	Pou4f1	Glut
+Brain	Glut	Csgalnact1		Glut	Csgalnact1		Glut
+Brain	Glut	Foxb1,Foxb1		Glut	Foxb1	Foxb1	Glut
+Brain	Glut	Foxb1,Foxb1		Glut	Foxb1	Foxb1	Glut
+Brain	Glut	Foxb1,Foxb1		Glut	Foxb1	Foxb1	Glut
+Brain	Glut	D130079A08Rik,Sox5		Glut	D130079A08Rik	Sox5	Glut
+Brain	Glut	Pitx2,Pitx2		Glut	Pitx2	Pitx2	Glut
+Brain	Glut	Tfap2d,Tfap2d		Glut	Tfap2d	Tfap2d	Glut
+Brain	Glut	Evx2,C1ql4,Slc5a7,Evx2		Glut	Evx2,C1ql4,Slc5a7	Evx2	Glut
+Brain	Glut	Mtnr1a,Evx1os,Evx1		Glut	Mtnr1a,Evx1os	Evx1	Glut
+Brain	Glut	Tcf24		Glut	Tcf24		Glut
+Brain	Glut	Prkcq		Glut	Prkcq		Glut
+Brain	Glut	Hpse2,Pou4f2,Barhl1,Pou4f2		Glut	Hpse2,Pou4f2	Barhl1,Pou4f2	Glut
+Brain	Glut	Robo3,Barhl1		Glut	Robo3	Barhl1	Glut
+Brain	Glut	Scml2,Npnt,Barhl1,Pou4f1		Glut	Scml2,Npnt	Barhl1,Pou4f1	Glut
+Brain	Glut	Ucn		Glut	Ucn		Glut
+Brain	Glut	Foxd2os,Slc17a6,Foxd2		Glut	Foxd2os,Slc17a6	Foxd2	Glut
+Brain	GABA	Rln3,Nkx2-2		GABA	Rln3	Nkx2-2	GABA
+Brain	GABA	En2,En2		GABA	En2	En2	GABA
+Brain	GABA	Sox14		GABA		Sox14	GABA
+Brain	GABA	Gm4675,Gabra1		GABA	Gm4675,Gabra1		GABA
+Brain	GABA	Sox21,Col23a1,Sox21,Tal1		GABA	Sox21,Col23a1	Sox21,Tal1	GABA
+Brain	GABA	Six3os1		GABA	Six3os1		GABA
+Brain	GABA	Six3os1,Car8,Kcnmb2,Zfp804b		GABA	Six3os1,Car8,Kcnmb2,Zfp804b		GABA
+Brain	GABA	9030622O22Rik,Gad1		GABA	9030622O22Rik,Gad1		GABA
+Brain	GABA	Nkx2-2,Slc32a1,Nkx2-2		GABA	Nkx2-2,Slc32a1	Nkx2-2	GABA
+Brain	GABA	Nkx2-2,Nkx2-2		GABA	Nkx2-2	Nkx2-2	GABA
+Brain	GABA	Gcnt4,Syt4		GABA	Gcnt4,Syt4		GABA
+Brain	GABA	Ptprk,Pdzrn4		GABA	Ptprk,Pdzrn4		GABA
+Brain	GABA	Tmem132d		GABA	Tmem132d		GABA
+Brain	GABA	Gad1		GABA	Gad1		GABA
+Brain	GABA	Cnksr3,Slc32a1		GABA	Cnksr3,Slc32a1		GABA
+Brain	MB Dopa	Ntn1,Pitx3		MB Dopa	Ntn1	Pitx3	MB Dopa
+Brain	Glut	Tspan18,Ankfn1		Glut	Tspan18,Ankfn1		Glut
+Brain	Glut	Prkcq,Arhgap36		Glut	Prkcq,Arhgap36		Glut
+Brain	Glut	Lhx4,Vsx2		Glut	Lhx4	Vsx2	Glut
+Brain	Glut	Lhx9,Cbln1,Gabrq,Lhx9,Jun		Glut	Lhx9,Cbln1,Gabrq	Lhx9,Jun	Glut
+Brain	Glut	D930028M14Rik,Evx2,Evx2		Glut	D930028M14Rik,Evx2	Evx2	Glut
+Brain	Glut	Vsx2,Lhx5,Vsx2,Lhx5		Glut	Vsx2,Lhx5	Vsx2,Lhx5	Glut
+Brain	Glut	Vsx2,Calb1,Vsx2		Glut	Vsx2,Calb1	Vsx2	Glut
+Brain	Glut	Plagl1		Glut		Plagl1	Glut
+Brain	Glut	Phox2b,Ptger3,Slc17a6,Phox2b		Glut	Phox2b,Ptger3,Slc17a6	Phox2b	Glut
+Brain	Glut	Tgfbr2,Prrxl1,Pcdh7,Prrxl1		Glut	Tgfbr2,Prrxl1,Pcdh7	Prrxl1	Glut
+Brain	Glut	Phox2b,Slc24a4,Phox2b,Mef2c		Glut	Phox2b,Slc24a4	Phox2b,Mef2c	Glut
+Brain	Glut	Evx1os		Glut	Evx1os		Glut
+Brain	Glut	Adcyap1,Vsx2,Pou4f2		Glut	Adcyap1	Vsx2,Pou4f2	Glut
+Brain	Glut	Slc17a6,Vsx2		Glut	Slc17a6	Vsx2	Glut
+Brain	Glut	6430553K19Rik		Glut	6430553K19Rik		Glut
+Brain	Glut	Ppp1r1c,Tlx3		Glut	Ppp1r1c	Tlx3	Glut
+Brain	Glut	H2-Ab1,Kcnd2,Barhl1		Glut	H2-Ab1,Kcnd2	Barhl1	Glut
+Brain	Glut	Slc17a6		Glut	Slc17a6		Glut
+Brain	Glut	Evx2,Evx2		Glut	Evx2	Evx2	Glut
+Brain	Glut	Phox2b,Hoxc4,Nrgn,Phox2b,Hoxc4		Glut	Phox2b,Hoxc4,Nrgn	Phox2b,Hoxc4	Glut
+Brain	Glut	Pyy,Vsx2		Glut	Pyy	Vsx2	Glut
+Brain	Glut	Calcr,Lhx4		Glut	Calcr	Lhx4	Glut
+Brain	Glut	Gm6213,Hoxc4,Pou4f1		Glut	Gm6213	Hoxc4,Pou4f1	Glut
+Brain	Glut	Hoxc4,Slc17a6,Sncg,Dpyd,Trhde,Hoxc4		Glut	Hoxc4,Slc17a6,Sncg,Dpyd,Trhde	Hoxc4	Glut
+Brain	Glut	Crabp1,Lhx9,Barhl1		Glut	Crabp1,Lhx9	Barhl1	Glut
+Brain	Glut	Tac1,Dab1		Glut	Tac1,Dab1		Glut
+Brain	Glut	Slc17a6,Lhx9,Lhx9		Glut	Slc17a6,Lhx9	Lhx9	Glut
+Brain	Glut	Phox2b,Phox2b		Glut	Phox2b	Phox2b	Glut
+Brain	Glut	Cntnap2,Pou4f1,Tshz3		Glut	Cntnap2	Pou4f1,Tshz3	Glut
+Brain	Glut	Aldh1a2		Glut	Aldh1a2		Glut
+Brain	Glut	Kcng4,C1ql3,Rasa4,Lhx9,Uncx,Neurod1		Glut	Kcng4,C1ql3,Rasa4	Lhx9,Uncx,Neurod1	Glut
+Brain	Glut	Dbh,Phox2b		Glut	Dbh	Phox2b	Glut
+Brain	Glut	Tbx20,Tbx20		Glut	Tbx20	Tbx20	Glut
+Brain	Glut	Htr5b,Crh,Pou4f1		Glut	Htr5b,Crh	Pou4f1	Glut
+Brain	Glut	Slc17a7,Bmpr1b,Rasef		Glut	Slc17a7,Bmpr1b,Rasef		Glut
+Brain	Glut	Fn1,Lbx1		Glut	Fn1	Lbx1	Glut
+Brain	Glut	Vmn1r206		Glut	Vmn1r206		Glut
+Brain	Glut	Ccdc172,Prrxl1,Glis1		Glut	Ccdc172,Prrxl1	Glis1	Glut
+Brain	Glut	Nmu,Hoxb7		Glut	Nmu	Hoxb7	Glut
+Brain	Glut	Fam129a,Hoxc4		Glut	Fam129a	Hoxc4	Glut
+Brain	Glut	Slc17a6,Vsx2		Glut	Slc17a6	Vsx2	Glut
+Brain	Glut	Calcb,Lhx4,Vdr		Glut	Calcb	Lhx4,Vdr	Glut
+Brain	Glut	Crx,Tulp1		Glut	Crx	Tulp1	Glut
+Brain	GABA	G630016G05Rik,Crnde		GABA	G630016G05Rik,Crnde		GABA
+Brain	GABA	Slc6a5,Lhx1os		GABA	Slc6a5,Lhx1os		GABA
+Brain	GABA	Col23a1,Pax2,Sst,Pax2		GABA	Col23a1,Pax2,Sst	Pax2	GABA
+Brain	GABA	Brs3,Hmcn1		GABA	Brs3,Hmcn1		GABA
+Brain	GABA	Sox14,Gad1,Sox14		GABA	Sox14,Gad1	Sox14	GABA
+Brain	GABA	Fgf7		GABA	Fgf7		GABA
+Brain	GABA	9530026P05Rik		GABA	9530026P05Rik		GABA
+Brain	GABA	Slc17a8,Slc32a1,Vwa5b1,Gata2,Irx5		GABA	Slc17a8,Slc32a1,Vwa5b1	Gata2,Irx5	GABA
+Brain	GABA	Gm38505,Lhx1os,Gad1		GABA	Gm38505,Lhx1os,Gad1		GABA
+Brain	GABA	Tal1,Tal1		GABA	Tal1	Tal1	GABA
+Brain	GABA	Olig3,Olig3		GABA	Olig3	Olig3	GABA
+Brain	GABA	Vmn1r207-ps		GABA	Vmn1r207-ps		GABA
+Brain	GABA	Gata2,Oprd1,Kcnh8		GABA	Gata2,Oprd1,Kcnh8		GABA
+Brain	GABA	Pax2,St3gal1,Pcdh20,Acan,Pax2		GABA	Pax2,St3gal1,Pcdh20,Acan	Pax2	GABA
+Brain	GABA	Dkk1		GABA	Dkk1		GABA
+Brain	GABA	Cox8b,Slc6a5,Nkx6-1,Six4		GABA	Cox8b,Slc6a5	Nkx6-1,Six4	GABA
+Brain	GABA	Mab21l2		GABA	Mab21l2		GABA
+Brain	GABA	Slc6a5		GABA	Slc6a5		GABA
+Brain	GABA	Slc6a5,G630016G05Rik,Arpp21,Pax2,Rarb,Zkscan16		GABA	Slc6a5,G630016G05Rik,Arpp21	Pax2,Rarb,Zkscan16	GABA
+Brain	GABA	Slc6a5		GABA	Slc6a5		GABA
+Brain	GABA	Pax2,Pax2		GABA	Pax2	Pax2	GABA
+Brain	GABA	Slc6a5		GABA	Slc6a5		GABA
+Brain	GABA	Skor1,Thrsp,Tfap2a,Pax2		GABA	Skor1,Thrsp	Tfap2a,Pax2	GABA
+Brain	GABA	Hoxa5,Gpr101,Hoxa5,Tfap2a		GABA	Hoxa5,Gpr101	Hoxa5,Tfap2a	GABA
+Brain	GABA	Serpina9,Pvalb,Slc32a1,Nkx6-1		GABA	Serpina9,Pvalb,Slc32a1	Nkx6-1	GABA
+Brain	GABA	Slc6a5,Pax2		GABA	Slc6a5	Pax2	GABA
+Brain	GABA	Slc6a5,Pax2		GABA	Slc6a5	Pax2	GABA
+Brain	GABA	Ramp3		GABA	Ramp3		GABA
+Brain	GABA	Slc6a5,Tal1		GABA	Slc6a5	Tal1	GABA
+Brain	GABA	Pax2,Egfr,Pax2		GABA	Pax2,Egfr	Pax2	GABA
+Brain	GABA	Ntf3,Slc6a5		GABA	Ntf3,Slc6a5		GABA
+Brain	GABA	Ngfr,Slc6a5		GABA	Ngfr,Slc6a5		GABA
+Brain	GABA	Pax2,Arhgap6,Adra1a,Pax2		GABA	Pax2,Arhgap6,Adra1a	Pax2	GABA
+Brain	GABA	Slc18a2		GABA	Slc18a2		GABA
+Brain	GABA	Xdh,Slc6a5		GABA	Xdh,Slc6a5		GABA
+Brain	GABA	Gbx1,Gbx1		GABA	Gbx1	Gbx1	GABA
+Brain	GABA	Arhgap15,Slc6a5,Slc4a4,Hoxa5,Tfap2a		GABA	Arhgap15,Slc6a5,Slc4a4	Hoxa5,Tfap2a	GABA
+Brain	GABA	Pax2,Pax2		GABA	Pax2	Pax2	GABA
+Brain	GABA	Kank1,Hoxa5,Ryr2,Gbx1		GABA	Kank1,Hoxa5,Ryr2	Gbx1	GABA
+Brain	GABA	Pkd2l1,Nkx6-1,Tal1		GABA	Pkd2l1	Nkx6-1,Tal1	GABA
+Brain	GABA	Tmem204,Slc6a5,Pax2		GABA	Tmem204,Slc6a5	Pax2	GABA
+Brain	GABA	Slc6a5,Shisa9,Rgs6,Pax2		GABA	Slc6a5,Shisa9,Rgs6	Pax2	GABA
+Brain	GABA	Zfp385c,Slc6a5,Id3		GABA	Zfp385c,Slc6a5	Id3	GABA
+Brain	GABA	Homer3,Cacna1e		GABA	Homer3,Cacna1e		GABA
+Brain	GABA	4930523C07Rik,Cacng2,Shisa8,En2		GABA	4930523C07Rik,Cacng2,Shisa8	En2	GABA
+Brain	GABA	Pcp2,Hes3		GABA	Pcp2	Hes3	GABA
+Brain	Glut	Gabra6,Ror1		Glut	Gabra6,Ror1		Glut
+Brain	Glut	Sln,Eomes,Klf3		Glut	Sln	Eomes,Klf3	Glut
+Brain	Astro-Epen	Dao,Gdf10,Gli1		Astro-Epen	Dao,Gdf10	Gli1	Astro-Epen
+Brain	Astro-Epen	Dao,Etv4,Klf12		Astro-Epen	Dao	Etv4,Klf12	Astro-Epen
+Brain	Astro-Epen	Aqp4,Cd38,Agt,Itih3,Dbx2		Astro-Epen	Aqp4,Cd38,Agt,Itih3	Dbx2	Astro-Epen
+Brain	Astro-Epen	Gja1,Gpc5		Astro-Epen	Gja1,Gpc5		Astro-Epen
+Brain	Astro-Epen	Gja1,Hs3st3a1,Olig1		Astro-Epen	Gja1,Hs3st3a1	Olig1	Astro-Epen
+Brain	Astro-Epen	Gfap,Slit2,Slc7a11,Prrx1		Astro-Epen	Gfap,Slit2,Slc7a11	Prrx1	Astro-Epen
+Brain	Astro-Epen	Gpr50,Apoe		Astro-Epen	Gpr50,Apoe		Astro-Epen
+Brain	Astro-Epen	Tmem212,Rarres2,Foxj1,Myb,Hey1		Astro-Epen	Tmem212,Rarres2	Foxj1,Myb,Hey1	Astro-Epen
+Brain	Astro-Epen	Sspo,Spag17,Msx1,Spdef		Astro-Epen	Sspo,Spag17	Msx1,Spdef	Astro-Epen
+Brain	Astro-Epen	Ttr,Kl,Msx1		Astro-Epen	Ttr,Kl	Msx1	Astro-Epen
+Brain	OPC-Oligo	Pdgfra,Olig2,Myt1		OPC-Oligo	Pdgfra	Olig2,Myt1	OPC-Oligo
+Brain	OPC-Oligo	Cldn11,Gjc3		OPC-Oligo	Cldn11,Gjc3		OPC-Oligo
+Brain	OEC	Aqp1		OEC	Aqp1		OEC
+Brain	Vascular	Slc47a1,Foxd1		Vascular	Slc47a1	Foxd1	Vascular
+Brain	Vascular	Apod,Slc6a13,Foxc1,Aff3		Vascular	Apod,Slc6a13	Foxc1,Aff3	Vascular
+Brain	Vascular	Kcnj8,Tbx18,Tbx2		Vascular	Kcnj8	Tbx18,Tbx2	Vascular
+Brain	Vascular	Acta2,Foxc1,Nr4a1		Vascular	Acta2	Foxc1,Nr4a1	Vascular
+Brain	Vascular	Ly6c1,Id1,Zfp366		Vascular	Ly6c1	Id1,Zfp366	Vascular
+Brain	Immune	C1qa,Tmem119,Fli1		Immune	C1qa,Tmem119	Fli1	Microglia NN
+Brain	Immune	Mrc1,Fli1,Trps1		Immune	Mrc1	Fli1,Trps1	BAM NN
+Brain	Immune	S100a9,Spi1,Mxd1		Immune	S100a9	Spi1,Mxd1	Monocytes NN
+Brain	Immune	Cd74,Batf3		Immune	Cd74	Batf3	DC NN
+Brain	Immune	Cd52,Gimap3,Ikzf3		Immune	Cd52,Gimap3	Ikzf3	Lymphoid NN
