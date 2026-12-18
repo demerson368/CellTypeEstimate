@@ -5,4 +5,4 @@ assign cell type based on xlsx file (--db), sheet (--cf), and transcription norm
   
 Example run:  
   
-cte4so.R --rds RDS_FILE --db XLSX_FILE --assay SCT --cf Yao_et_al_mouse_format --sheet MARKER_SHEET  --class_split TRUE --overwrite TRUE. 
+cte4so.R --rds RDS_FILE --db XLSX_FILE --assay SCT --cf XLSX_FILE_LABEL --sheet MARKER_SHEET  --class_split TRUE --overwrite TRUE. 
